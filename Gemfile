@@ -11,6 +11,7 @@ group :development do
   gem "benchmark-ips"
   gem "bundle-audit"
   gem "minitest"
+  gem "minitest-mock"
   gem "minitest-around"
   gem "overcommit"
   gem "rake"
